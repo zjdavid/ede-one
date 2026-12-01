@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工具越来越快，为什么好作品还是稀缺？ · 林默</title>
+<meta name="description" content="生成内容几乎零成本的时代，拉开差距的不再是产出速度，而是两件无法外包的事：对问题边界的判断力，以及在真实反馈里打磨出来的手艺。">
+<link rel="canonical" href="https://ede.one/decks/craft-of-thinking/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deck Studio">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="工具越来越快，为什么好作品还是稀缺？">
+<meta property="og:description" content="生成内容几乎零成本的时代，拉开差距的不再是产出速度，而是两件无法外包的事：对问题边界的判断力，以及在真实反馈里打磨出来的手艺。">
+<meta property="og:url" content="https://ede.one/decks/craft-of-thinking/">
+<meta property="og:image" content="https://ede.one/deck-slides/craft-of-thinking/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-11-30">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="工具越来越快，为什么好作品还是稀缺？">
+<meta name="twitter:description" content="生成内容几乎零成本的时代，拉开差距的不再是产出速度，而是两件无法外包的事：对问题边界的判断力，以及在真实反馈里打磨出来的手艺。">
+<meta name="twitter:image" content="https://ede.one/deck-slides/craft-of-thinking/og.jpg">
+<meta name="theme-color" content="#132a2e">
+<link rel="preload" as="image" href="/deck-slides/craft-of-thinking/01.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "工具越来越快，为什么好作品还是稀缺？", "description": "生成内容几乎零成本的时代，拉开差距的不再是产出速度，而是两件无法外包的事：对问题边界的判断力，以及在真实反馈里打磨出来的手艺。", "datePublished": "2026-11-30", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "林默"}, "image": "https://ede.one/deck-slides/craft-of-thinking/og.jpg", "url": "https://ede.one/decks/craft-of-thinking/"}</script>
+<style>
+:root{
+  --paper:#f9f6f0;
+  --card:#ffffff;
+  --ink:#141716;
+  --ink-2:#383d3b;
+  --muted:#676c68;
+  --faint:#949892;
+  --rule:#e5dfd2;
+  --accent:#1d6b66;
+  --accent-text:#165450;
+  --deep:#132a2e;
+  --deep-2:#0c1d20;
+  --deep-glow:#1d4248;
+  --on-deep:#f6f1e6;
+  --on-deep-2:rgba(246,241,230,.78);
+  --on-deep-3:rgba(246,241,230,.56);
+  --serif:"Noto Serif SC","Noto Serif CJK SC","Songti SC","STSong",serif;
+  --sans:"Noto Sans SC","Noto Sans CJK SC","PingFang SC","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  --wide:1180px;
+  --measure:680px;
+  --gut:clamp(16px,4vw,48px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ol,ul,figure{margin:0}
+img{max-width:100%}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:12px;z-index:30;padding:8px 12px;background:var(--on-deep);color:var(--deep)}
+.wrap{max-width:calc(var(--wide) + 2*var(--gut));margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+
+/* Hero Stage */
+.stage{background:radial-gradient(110% 90% at 92% -10%,var(--deep-glow) 0%,rgba(29,66,72,0) 60%),linear-gradient(180deg,var(--deep) 0%,var(--deep-2) 100%);color:var(--on-deep)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;font-size:14px}
+.brand{display:inline-flex;align-items:center;gap:10px;font:700 16px/1 var(--serif);letter-spacing:.06em;color:var(--on-deep)}
+.brand-mark{width:28px;height:28px;border-radius:7px;background:rgba(246,241,230,.12);border:1px solid rgba(246,241,230,.22);display:grid;place-items:center;font-size:14px}
+.bar nav{display:flex;gap:20px;color:var(--on-deep-2)}
+.bar nav a:hover{color:var(--on-deep)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(40px,6vw,80px) 0 clamp(40px,6vw,72px)}
+.kicker{font-size:13.5px;color:var(--on-deep-3)}
+.kicker>*+*::before{content:"·";margin:0 8px}
+.hero h1{margin-top:14px;font:900 clamp(30px,4.2vw,46px)/1.25 var(--serif);letter-spacing:.005em;text-wrap:balance}
+.lede{margin-top:18px;font-size:clamp(15.5px,1.45vw,17.5px);line-height:1.82;color:var(--on-deep-2)}
+.facts{margin-top:16px;font-size:14px;color:var(--on-deep-3)}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:26px;font-size:14.5px}
+.play{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:var(--on-deep);color:var(--deep);font-weight:700;transition:transform .2s}
+.play:hover{transform:translateY(-1px)}
+.actions .alt{color:var(--on-deep-2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.actions .alt:hover{color:var(--on-deep)}
+.cover{display:block;border-radius:10px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.08)}
+.cover img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+
+/* Sticky TOC */
+.toc{position:sticky;top:0;z-index:20;background:rgba(249,246,240,.94);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;align-items:center;gap:18px;height:58px}
+.toc-title{flex:0 1 auto;min-width:0;font:700 15px/1.3 var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:20em}
+.chapters{flex:1 1 auto;display:flex;gap:4px 18px;overflow-x:auto;scrollbar-width:none;font-size:14px;color:var(--muted);white-space:nowrap}
+.chapters::-webkit-scrollbar{display:none}
+.chapters a{padding:4px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.chapters a:hover{color:var(--ink)}
+.chapters a[aria-current=true]{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+.toc details{position:relative;flex:0 0 auto;margin-left:auto}
+.toc summary{list-style:none;cursor:pointer;font-size:14px;color:var(--ink-2);padding:6px 2px;user-select:none}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::after{content:" ▾";color:var(--faint)}
+.toc ol{position:absolute;right:0;top:40px;width:min(440px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;padding:10px;list-style:none;background:var(--card);border-radius:12px;box-shadow:0 18px 50px rgba(20,23,22,.16),0 0 0 1px var(--rule)}
+.toc ol a{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:8px;padding:7px 8px;border-radius:8px;font-size:14px;line-height:1.5;color:var(--ink-2)}
+.toc ol a:hover{background:#f2ede3;color:var(--ink)}
+.toc ol span{color:var(--faint);font-variant-numeric:tabular-nums}
+.toc .play-sm{flex:0 0 auto;padding:7px 14px;border-radius:999px;background:var(--ink);color:#fff;font-size:13.5px;font-weight:700}
+.toc .play-sm:hover{opacity:.88}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--accent)}
+
+/* Main Slide Entries */
+main{padding-bottom:64px}
+.slide{padding:clamp(48px,6vw,84px) 0 0}
+.slide+.slide{margin-top:clamp(8px,2vw,24px)}
+.slide-kicker{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.04em;color:var(--muted)}
+.slide-kicker::before{content:"";width:22px;height:1px;background:var(--faint)}
+.slide-kicker b{font-weight:600;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.slide h2{margin-top:12px;max-width:30em;font:800 clamp(22px,2.5vw,32px)/1.4 var(--serif);text-wrap:balance}
+.slide-body{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:22px}
+.with-script .slide-body{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start;gap:clamp(24px,4vw,48px)}
+.with-script figure{order:2;position:sticky;top:76px}
+.shot{display:block;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(20,23,22,.06),0 10px 30px rgba(20,23,22,.08),0 0 0 1px var(--rule);transition:transform .2s}
+.shot:hover{transform:translateY(-2px)}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.no-script figure{max-width:980px}
+
+.script p{font-size:17px;line-height:1.95;color:var(--ink-2)}
+.script p+p{margin-top:14px}
+.script .script-label{margin-bottom:10px;font-size:12.5px;line-height:1.6;letter-spacing:.08em;color:var(--faint)}
+details.text{margin-top:18px;border-top:1px solid var(--rule);padding-top:12px}
+details.text summary{cursor:pointer;font-size:13.5px;color:var(--muted);user-select:none}
+details.text summary:hover{color:var(--ink)}
+details.text .lines{margin-top:10px}
+details.text .lines p{font-size:15px;line-height:1.8;color:var(--ink-2)}
+details.text .lines p+p{margin-top:6px}
+.links{margin-top:16px;font-size:14.5px;line-height:1.7}
+.links span{display:block;font-size:12.5px;letter-spacing:.06em;color:var(--faint);margin-bottom:4px}
+.links a{color:var(--accent-text);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;margin-right:14px}
+
+/* Colophon & Footer */
+.colophon{margin-top:64px;padding:36px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.colophon h3{font:700 16px/1.4 var(--serif);margin-bottom:8px}
+.colophon p{font-size:14.5px;color:var(--muted);line-height:1.75}
+.colophon a.cta{display:inline-block;margin-top:10px;font-size:14.5px;font-weight:600;color:var(--accent-text);text-decoration:underline;text-underline-offset:4px}
+
+.related{margin-top:12px;padding:32px 0;border-top:1px solid var(--rule)}
+.related h3{font:700 15px/1.4 var(--serif);color:var(--muted);margin-bottom:16px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.related-card{display:block;padding:16px 18px;border-radius:10px;background:var(--card);border:1px solid var(--rule);transition:border-color .2s}
+.related-card:hover{border-color:var(--accent)}
+.related-card b{display:block;font:700 15.5px/1.4 var(--serif);color:var(--ink)}
+.related-card span{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+
+footer{padding:28px 0 44px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer nav{display:flex;gap:18px}
+footer a:hover{color:var(--ink)}
+
+@media (max-width:960px){
+  .hero{grid-template-columns:1fr}
+  .with-script .slide-body{grid-template-columns:1fr}
+  .with-script figure{order:0;position:static}
+  .toc-title{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="stage">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="/decks/">
+        <span class="brand-mark">D</span>
+        <span>Deck Studio</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="/decks/">全部课件</a><a href="/decks/#about">关于系统</a>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <div>
+        <div class="kicker"><span>公开分享</span><span>Deck Studio 示例场</span><span>2026年11月30日</span></div>
+        <h1>工具越来越快，为什么好作品还是稀缺？</h1>
+        <p class="lede">生成内容几乎零成本的时代，拉开差距的不再是产出速度，而是两件无法外包的事：对问题边界的判断力，以及在真实反馈里打磨出来的手艺。</p>
+        <p class="facts">面向：创作者、工程师与产品设计者 · 10 页 · 方法论 · 判断力 · 手艺</p>
+        <div class="actions">
+          <a class="play" href="./slides/">▶ 播放幻灯片</a>
+          <a class="alt" href="#slide-1">直接往下读 ↓</a>
+        </div>
+      </div>
+      <a class="cover" href="./slides/" aria-label="全屏播放幻灯片">
+        <img src="/deck-slides/craft-of-thinking/01.webp" alt="工具越来越快，为什么好作品还是稀缺？ 封面" width="1600" height="900">
+      </a>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="课件目录">
+  <div class="wrap">
+    <span class="toc-title">工具越来越快，为什么好作品还是稀缺？</span>
+    <div class="chapters">
+      <a href="#slide-1" data-chapter="illusion">一、效率的幻觉</a><a href="#slide-4" data-chapter="structure">二、好作品的底层结构</a><a href="#slide-8" data-chapter="practice">三、把判断练成手艺</a>
+    </div>
+    <details>
+      <summary>目录</summary>
+      <ol>
+        <li><a href="#slide-1"><span>01</span><span>工具越来越快，为什么好作品还是稀缺？</span></a></li><li><a href="#slide-2"><span>02</span><span>第一幕：产出暴涨，但筛选成本也在暴涨</span></a></li><li><a href="#slide-3"><span>03</span><span>时间去哪了：一个真实项目的耗时拆解</span></a></li><li><a href="#slide-4"><span>04</span><span>核心结论：工具给得了答案，给不了两样东西</span></a></li><li><a href="#slide-5"><span>05</span><span>拆解好作品的三层结构</span></a></li><li><a href="#slide-6"><span>06</span><span>案例：为什么最好的优化常常是做减法</span></a></li><li><a href="#slide-7"><span>07</span><span>品味不是天赋，是高频对比的结果</span></a></li><li><a href="#slide-8"><span>08</span><span>把判断练成手艺的三个动作</span></a></li><li><a href="#slide-9"><span>09</span><span>发布前的三个自检问题</span></a></li><li><a href="#slide-10"><span>10</span><span>尾声：让工具负责速度，让自己负责方向与分寸</span></a></li>
+      </ol>
+    </details>
+    <a class="play-sm" href="./slides/">▶ 播放</a>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</nav>
+
+<main id="main" class="wrap">
+  <article id="slide-1" class="slide with-script" data-chapter="illusion"><div class="slide-kicker"><b>01</b> · 一、效率的幻觉</div><h2>工具越来越快，为什么好作品还是稀缺？</h2><div class="slide-body"><figure><a class="shot" href="./slides/#1.0" title="在幻灯片中打开第 1 页"><img src="/deck-slides/craft-of-thinking/01.webp" alt="第 1 页：工具越来越快，为什么好作品还是稀缺？" width="1600" height="900" loading="eager"></a></figure><div class="script"><div class="script-label">讲稿</div><p>大家有没有一种感觉：这两年我们手里的工具越来越强，写代码、画图、做演示文稿，速度比以前快了十倍不止。</p><p>但奇怪的是，真正让人眼前一亮、愿意收藏和反复回看的好作品，并没有跟着变成十倍。今天我们就聊聊这件事背后的原因。</p><details class="text"><summary>本页文字</summary><div class="lines"><p>公开分享 · Deck Studio 示例课件</p><p>工具越来越快，为什么好作品还是稀缺？</p><p>当「把东西做出来」的成本趋近于零，决定上限的，反而是那些无法被一键生成的部分。</p><p>2026年11月 · 按 → 或点击继续 · 按 N 打开提词器</p></div></details></div></div></article>
+<article id="slide-2" class="slide with-script" data-chapter="illusion"><div class="slide-kicker"><b>02</b> · 一、效率的幻觉</div><h2>第一幕：产出暴涨，但筛选成本也在暴涨</h2><div class="slide-body"><figure><a class="shot" href="./slides/#2.0" title="在幻灯片中打开第 2 页"><img src="/deck-slides/craft-of-thinking/02.webp" alt="第 2 页：第一幕：产出暴涨，但筛选成本也在暴涨" width="1600" height="900" loading="eager"></a></figure><div class="script"><div class="script-label">讲稿</div><p>过去我们做一件事，大部分精力花在「把初稿磨出来」上面。</p><p>而现在，任何工具都能在几分钟里给你一份看起来很像样的东西。这导致瓶颈彻底转移了：最贵的不再是生产，而是验收和删减。</p><p>工整不等于正确，完整不等于有效。速度变快了，反而让「没有判断力的产出」更容易淹没自己。</p><details class="text"><summary>本页文字</summary><div class="lines"><p>01 · 效率的幻觉</p><p>「看起来像样」的速度，已经远超人类验收的速度</p><p>旧瓶颈：制作成本</p><p>过去难在「从 0 到 1 写出来」</p><p>排版、写初稿、查资料占了 80% 的时间，只要能按时交出完整成品，就已经赢过大多数人。</p><p>新瓶颈：判断与取舍</p><p>现在难在「知道该删掉哪 80%」</p><p>五分钟就能生成一份结构工整、术语齐全的方案——但它到底有没有切中要害，工具不会替你负责。</p><p>工整 ≠ 正确</p><p>完整 ≠ 有效</p><p>快 ≠ 完成了</p></div></details></div></div></article>
+<article id="slide-3" class="slide with-script" data-chapter="illusion"><div class="slide-kicker"><b>03</b> · 一、效率的幻觉</div><h2>时间去哪了：一个真实项目的耗时拆解</h2><div class="slide-body"><figure><a class="shot" href="./slides/#3.0" title="在幻灯片中打开第 3 页"><img src="/deck-slides/craft-of-thinking/03.webp" alt="第 3 页：时间去哪了：一个真实项目的耗时拆解" width="1600" height="900" loading="lazy"></a></figure><div class="script"><div class="script-label">讲稿</div><p>这是我们在一个真实项目里做的复盘：真正用来生成初稿和脚手架的时间，其实只占了不到七分之一。</p><p>接近四成的时间，花在反复追问「我们到底在解决谁的什么问题」「哪些功能今天坚决不做」。</p><p>剩下将近一半的时间，全在真实环境里处理边界情况、删掉多余设计，把体验打磨到顺手。这 86%，才是作品拉开差距的地方。</p><details class="text"><summary>本页文字</summary><div class="lines"><p>02 · 真实耗时分布</p><p>在一个高标准项目里，时间真正花在哪？</p><p>生成初稿 / 脚手架</p><p>14%</p><p>定义问题与约束</p><p>38%</p><p>边界调试与删繁就简</p><p>48%</p><p>示例数据：基于一次 40 小时产品原型到上线的复盘记录</p></div></details></div></div></article>
+<article id="slide-4" class="slide with-script" data-chapter="structure"><div class="slide-kicker"><b>04</b> · 二、好作品的底层结构</div><h2>核心结论：工具给得了答案，给不了两样东西</h2><div class="slide-body"><figure><a class="shot" href="./slides/#4.0" title="在幻灯片中打开第 4 页"><img src="/deck-slides/craft-of-thinking/04.webp" alt="第 4 页：核心结论：工具给得了答案，给不了两样东西" width="1600" height="900" loading="lazy"></a></figure><div class="script"><div class="script-label">讲稿</div><p>所以我的核心结论其实很简单：工具已经把「标准答案」打成了白菜价。</p><p>真正稀缺的第一样东西，是对问题边界的判断——知道什么值得做、在哪里会坏掉。</p><p>第二样东西，是在真实反馈里亲手迭代出来的手艺——那种你看了就知道「这里差一口气」的直觉。</p><details class="text"><summary>本页文字</summary><div class="lines"><p>核心命题</p><p>工具让「标准答案」几乎免费。</p><p>好作品稀缺，是因为它依赖两样</p><p>① 问题边界的判断 与 ② 亲手迭代的手艺。</p></div></details></div></div></article>
+<article id="slide-5" class="slide with-script" data-chapter="structure"><div class="slide-kicker"><b>05</b> · 二、好作品的底层结构</div><h2>拆解好作品的三层结构</h2><div class="slide-body"><figure><a class="shot" href="./slides/#5.0" title="在幻灯片中打开第 5 页"><img src="/deck-slides/craft-of-thinking/05.webp" alt="第 5 页：拆解好作品的三层结构" width="1600" height="900" loading="lazy"></a></figure><div class="script"><div class="script-label">讲稿</div><p>如果把一件作品拆成三层：最上面是看得见的成品、模板和提示词，这一层现在几乎免费，也最容易被抄走。</p><p>往下一层，是藏在背后的约束与取舍：你为什么选这个结构、为什么砍掉那个入口，这决定了作品有没有骨架。</p><p>最底层是品味与手艺：你得见过足够多真正好的东西，又亲手改过足够多差强人意的版本，才能一眼看出差在哪里。</p><details class="text"><summary>本页文字</summary><div class="lines"><p>03 · 结构拆解</p><p>从表层到底层：为什么抄模板抄不出好作品？</p><p>表层 · 成品与模板</p><p>提示词 · 组件库 · 配色方案</p><p>中层 · 约束与取舍</p><p>目标用户是谁 · 放弃什么 · 性能与成本边界</p><p>底层 · 品味与手艺</p><p>见过足够多的好东西 · 亲手修过足够多的坏东西</p><p>第一层（最容易复制）</p><p>一分钟就能抄走，但脱离上下文就会水土不服。</p><p>第二层（决定方向对不对）</p><p>每一次「砍掉一个多余功能」，都来自清晰的约束模型。</p><p>第三层（决定细节耐不耐看）</p><p>无法靠背口诀获得，只能在持续交付与复盘中沉淀。</p></div></details></div></div></article>
+<article id="slide-6" class="slide with-script" data-chapter="structure"><div class="slide-kicker"><b>06</b> · 二、好作品的底层结构</div><h2>案例：为什么最好的优化常常是做减法</h2><div class="slide-body"><figure><a class="shot" href="./slides/#6.0" title="在幻灯片中打开第 6 页"><img src="/deck-slides/craft-of-thinking/06.webp" alt="第 6 页：案例：为什么最好的优化常常是做减法" width="1600" height="900" loading="lazy"></a></figure><div class="script"><div class="script-label">讲稿</div><p>举个很贴近今天的例子：我们要做一个课件站点，第一反应往往是上重型前端框架、接数据库、做后台管理系统。</p><p>但只要换一个问题——「课件本质上是读多写少的静态内容，能不能把复杂度全留在本地构建期？」——整个系统立刻变成纯静态文件，快、稳、零运维成本。</p><details class="text"><summary>本页文字</summary><div class="lines"><p>04 · 判断力案例</p><p>遇到复杂问题时，先别急着加架构</p><p>常见惯性：堆复杂度</p><p>「加缓存、拆微服务、上框架」</p><p>引入 5 个新依赖，部署链路变长</p><p>每改一行样式都要重新构建半分钟</p><p>问题被掩盖了，维护成本翻倍</p><p>换一个问题：回到底层约束</p><p>「如果只输出纯静态 HTML 呢？」</p><p>零运行时依赖，首屏毫秒级打开</p><p>构建管线把复杂度留在编译期</p><p>一份源码同时产出放映版与阅读版</p><p>参考延伸：MDN Web 性能指南 ↗</p></div></details><div class="links"><span>本页链接</span><a href="https://developer.mozilla.org/zh-CN/docs/Web/Performance" target="_blank" rel="noopener">MDN Web 性能指南 ↗</a></div></div></div></article>
+<article id="slide-7" class="slide with-script" data-chapter="structure"><div class="slide-kicker"><b>07</b> · 二、好作品的底层结构</div><h2>品味不是天赋，是高频对比的结果</h2><div class="slide-body"><figure><a class="shot" href="./slides/#7.0" title="在幻灯片中打开第 7 页"><img src="/deck-slides/craft-of-thinking/07.webp" alt="第 7 页：品味不是天赋，是高频对比的结果" width="1600" height="900" loading="lazy"></a></figure><div class="script"><div class="script-label">讲稿</div><p>很多人不敢动手，是因为做出来的第一版远不如自己心里想的好看，觉得自己「眼高手低」。</p><p>但恰恰相反：能看出第一版哪里别扭，说明你的判断力已经上线了。接下来要做的，只是把这种不舒服变成具体的修改清单。</p><details class="text"><summary>本页文字</summary><div class="lines"><p>05 · 关于品味</p><p>「你之所以觉得自己眼高手低，说明你的品味正在起作用；真正危险的，是从来没觉得哪里不对。」</p><p>—— 创作与工程实践中的常见共识 · 延伸阅读 ↗</p><p>差距本身不是坏事——它就是你下一轮迭代最精确的指南针。</p></div></details><div class="links"><span>本页链接</span><a href="https://en.wikipedia.org/wiki/Taste_(sociology)" target="_blank" rel="noopener">延伸阅读 ↗</a></div></div></div></article>
+<article id="slide-8" class="slide with-script" data-chapter="practice"><div class="slide-kicker"><b>08</b> · 三、把判断练成手艺</div><h2>把判断练成手艺的三个动作</h2><div class="slide-body"><figure><a class="shot" href="./slides/#8.0" title="在幻灯片中打开第 8 页"><img src="/deck-slides/craft-of-thinking/08.webp" alt="第 8 页：把判断练成手艺的三个动作" width="1600" height="900" loading="lazy"></a></figure><div class="script"><div class="script-label">讲稿</div><p>第一，动工之前先写下可证伪的小假设，别等做完了再事后诸葛亮。</p><p>第二，心态上把第一版当成用来扔的草稿。追求第一版就完美，只会让你迟迟不敢发布。</p><p>第三，每次交付后花十分钟写一页复盘。复盘不是写给别人看的，是用来校准你脑子里的世界模型。</p><details class="text"><summary>本页文字</summary><div class="lines"><p>06 · 训练方法</p><p>怎么把「知道」真正变成「做到」？</p><p>01</p><p>先立可证伪的小假设</p><p>动工前写下预期：「砍掉这个步骤后，完成率应该上升」，让现实有机会给你打分。</p><p>02</p><p>把第一版当成用来扔的草稿</p><p>用 20% 的时间跑通最小闭环，立刻放到真实屏幕与真实读者面前接受检验。</p><p>03</p><p>每次交付后留下一页复盘</p><p>记录「我原本以为会怎样，结果发生了什么」——这就是长出直觉最快的方式。</p></div></details></div></div></article>
+<article id="slide-9" class="slide with-script" data-chapter="practice"><div class="slide-kicker"><b>09</b> · 三、把判断练成手艺</div><h2>发布前的三个自检问题</h2><div class="slide-body"><figure><a class="shot" href="./slides/#9.0" title="在幻灯片中打开第 9 页"><img src="/deck-slides/craft-of-thinking/09.webp" alt="第 9 页：发布前的三个自检问题" width="1600" height="900" loading="lazy"></a></figure><div class="script"><div class="script-label">讲稿</div><p>第一个自检：如果强行删掉一半，核心观点还在吗？好作品往往是删出来的。</p><p>第二个自检：里面有没有至少一个只有你亲历过才能写出的具体细节？</p><p>第三个自检：读者合上页面之后，脑子里能留下的那一句话是什么？</p><details class="text"><summary>本页文字</summary><div class="lines"><p>07 · 发布清单</p><p>下次准备交付前，问自己这三个问题</p><p>CHECK 01</p><p>如果删掉一半内容，核心观点还成立吗？</p><p>如果依然成立，说明被删掉的那一半本来就在稀释注意力。</p><p>CHECK 02</p><p>有没有哪怕一个「非你不可」的真实细节？</p><p>真实踩过的坑、具体的数据与案例，是任何通用模板都替你编不出来的。</p><p>CHECK 03</p><p>读者离开后，还能记住哪一句话？</p><p>如果连你自己都说不出那一句，就需要重新收束主线。</p></div></details></div></div></article>
+<article id="slide-10" class="slide with-script" data-chapter="practice"><div class="slide-kicker"><b>10</b> · 三、把判断练成手艺</div><h2>尾声：让工具负责速度，让自己负责方向与分寸</h2><div class="slide-body"><figure><a class="shot" href="./slides/#10.0" title="在幻灯片中打开第 10 页"><img src="/deck-slides/craft-of-thinking/10.webp" alt="第 10 页：尾声：让工具负责速度，让自己负责方向与分寸" width="1600" height="900" loading="lazy"></a></figure><div class="script"><div class="script-label">讲稿</div><p>回到开头的问题：工具越来越快，好作品为什么依然稀缺？因为速度可以外包，方向与分寸不能。</p><p>把重复的体力交给工具和自动化管线，把省下来的时间留给思考、取舍和打磨。谢谢大家！</p><details class="text"><summary>本页文字</summary><div class="lines"><p>尾声</p><p>让工具负责速度，让自己负责方向与分寸。</p><p>工具越快，清晰的判断与诚实的手艺就越值钱。谢谢阅读与聆听。</p><p>Deck Studio · 点击右下角「阅读版」可切换至图文长页</p></div></details></div></div></article>
+
+  <section class="colophon">
+    <div>
+      <h3>关于这份课件</h3>
+      <p>这是幻灯片的静态图文阅读版：右侧每张图为原幻灯片最终态截图，左侧讲稿与文字均由同一份源码自动提取生成。</p>
+      <a class="cta" href="./slides/">全屏播放原幻灯片（支持提词器与分步动画）→</a>
+    </div>
+    <div>
+      <h3>快捷键提示</h3>
+      <p>进入放映页后，可用 <code>→</code> / <code>空格</code> 逐步推进，<code>N</code> 打开右侧提词器，<code>O</code> 查看全页总览，<code>F</code> 切换全屏，<code>G</code> 查看录屏摄像头安全区。</p>
+    </div>
+  </section>
+
+  
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>由 Deck Studio 自动化构建 · 纯静态输出，零前端框架依赖</span>
+    <nav>
+      <a href="/decks/">全部课件</a>
+      <a href="./slides/">全屏放映</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(() => {
+  // Hash compatibility (#s3, #slide-03, #/2 -> #slide-3)
+  const h = location.hash;
+  const m = h.match(/^#s(\d+)$/) || h.match(/^#slide-0+(\d+)$/) || h.match(/^#\/(\d+)/);
+  if (m) {
+    const n = +m[1] + (h.startsWith("#/") ? 1 : 0);
+    const t = document.getElementById("slide-" + n);
+    if (t) {
+      history.replaceState(null, "", "#slide-" + n);
+      t.scrollIntoView();
+    }
+  }
+
+  // Reading progress bar
+  const bar = document.querySelector(".progress");
+  const main = document.querySelector("main");
+  const tick = () => {
+    if (!bar || !main) return;
+    const b = main.getBoundingClientRect();
+    const denom = Math.max(1, b.height - innerHeight);
+    const p = Math.min(1, Math.max(0, -b.top / denom));
+    bar.style.width = p * 100 + "%";
+  };
+  addEventListener("scroll", tick, { passive: true });
+  tick();
+
+  // Active chapter highlight via IntersectionObserver
+  const links = [...document.querySelectorAll(".chapters a")];
+  if (links.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        const c = e.target.dataset.chapter;
+        if (!c) continue;
+        links.forEach((a) => a.setAttribute("aria-current", String(a.dataset.chapter === c)));
+      }
+    }, { rootMargin: "-35% 0px -55% 0px" });
+    document.querySelectorAll(".slide").forEach((s) => io.observe(s));
+  }
+
+  // Close TOC dropdown after selection or outside click
+  const d = document.querySelector(".toc details");
+  if (d) {
+    d.addEventListener("click", (e) => {
+      if (e.target.closest("ol a")) d.open = false;
+    });
+    document.addEventListener("click", (e) => {
+      if (d.open && !d.contains(e.target)) d.open = false;
+    });
+  }
+})();
+</script>
+</body>
+</html>

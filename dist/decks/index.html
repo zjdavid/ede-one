@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全部课件 · Deck Studio</title>
+<meta name="description" content="一份源码，同时输出全屏交互式幻灯片与图文阅读页">
+<meta name="theme-color" content="#132a2e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f9f6f0;
+  --card:#ffffff;
+  --ink:#141716;
+  --ink-2:#383d3b;
+  --muted:#676c68;
+  --rule:#e5dfd2;
+  --accent:#1d6b66;
+  --deep:#132a2e;
+  --deep-2:#0c1d20;
+  --deep-glow:#1d4248;
+  --on-deep:#f6f1e6;
+  --on-deep-2:rgba(246,241,230,.78);
+  --on-deep-3:rgba(246,241,230,.56);
+  --serif:"Noto Serif SC","Noto Serif CJK SC","Songti SC","STSong",serif;
+  --sans:"Noto Sans SC","Noto Sans CJK SC","PingFang SC","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  --wide:1180px;
+  --gut:clamp(16px,4vw,48px);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:calc(var(--wide) + 2*var(--gut));margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+
+header{background:radial-gradient(110% 90% at 92% -10%,var(--deep-glow) 0%,rgba(29,66,72,0) 60%),linear-gradient(180deg,var(--deep) 0%,var(--deep-2) 100%);color:var(--on-deep);padding:24px 0 clamp(44px,6vw,76px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:14px}
+.brand{display:inline-flex;align-items:center;gap:10px;font:700 16px/1 var(--serif);letter-spacing:.06em}
+.brand-mark{width:28px;height:28px;border-radius:7px;background:rgba(246,241,230,.12);border:1px solid rgba(246,241,230,.22);display:grid;place-items:center;font-size:14px}
+.bar nav{display:flex;gap:20px;color:var(--on-deep-2)}
+.bar nav a:hover{color:var(--on-deep)}
+.hero-copy{margin-top:clamp(32px,5vw,56px);max-width:720px}
+.hero-copy h1{font:900 clamp(32px,4.2vw,48px)/1.22 var(--serif)}
+.hero-copy p{margin-top:14px;font-size:17px;line-height:1.8;color:var(--on-deep-2)}
+
+main{padding:clamp(36px,5vw,64px) 0 80px}
+.deck-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:28px}
+.deck-card{background:var(--card);border:1px solid var(--rule);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.deck-card:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(20,23,22,.08)}
+.deck-thumb{display:block;aspect-ratio:16/9;overflow:hidden;background:#141716;border-bottom:1px solid var(--rule)}
+.deck-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.deck-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1 1 auto}
+.deck-meta{font-size:13px;color:var(--muted)}
+.deck-card h2{margin-top:8px;font:800 22px/1.38 var(--serif)}
+.deck-card p{margin-top:10px;font-size:14.5px;line-height:1.75;color:var(--ink-2);flex:1 1 auto}
+.deck-actions{margin-top:20px;display:flex;align-items:center;gap:12px;font-size:14px}
+.btn-read{padding:8px 16px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600}
+.btn-play{padding:8px 16px;border-radius:999px;border:1px solid var(--rule);color:var(--ink-2);font-weight:600}
+.btn-play:hover{border-color:var(--ink);color:var(--ink)}
+
+.about{margin-top:64px;padding:32px;border-radius:14px;background:var(--card);border:1px solid var(--rule)}
+.about h2{font:800 20px/1.4 var(--serif);margin-bottom:10px}
+.about p{font-size:15px;color:var(--ink-2);line-height:1.8;max-width:780px}
+
+footer{padding:28px 0 44px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="/decks/">
+        <span class="brand-mark">D</span>
+        <span>Deck Studio</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="/decks/">全部课件</a><a href="/decks/#about">关于系统</a>
+      </nav>
+    </div>
+    <div class="hero-copy">
+      <h1>全部课件</h1>
+      <p>一份源码，同时输出全屏交互式幻灯片与图文阅读页</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="deck-grid">
+    <article class="deck-card"><a class="deck-thumb" href="/decks/craft-of-thinking/"><img src="/deck-slides/craft-of-thinking/01.webp" alt="工具越来越快，为什么好作品还是稀缺？" loading="lazy"></a><div class="deck-body"><div class="deck-meta">公开分享 · 2026年11月30日 · 10 页</div><h2><a href="/decks/craft-of-thinking/">工具越来越快，为什么好作品还是稀缺？</a></h2><p>生成内容几乎零成本的时代，拉开差距的不再是产出速度，而是两件无法外包的事：对问题边界的判断力，以及在真实反馈里打磨出来的手艺。</p><div class="deck-actions"><a class="btn-read" href="/decks/craft-of-thinking/">阅读图文版</a><a class="btn-play" href="/decks/craft-of-thinking/slides/">▶ 播放幻灯片</a></div></div></article>
+  </div>
+
+  <section id="about" class="about">
+    <h2>关于这套双形态课件工作流</h2>
+    <p>每份课件只需维护一套 <code>slides.html</code> + <code>deck.json</code> 源码。执行构建脚本后，系统会自动用无头浏览器将每页最终态渲染为 16:9 WebP 截图，同时提取每页讲稿、文字与参考链接，一键输出「全屏交互式 PPT 放映页（含提词器）」与「SEO 友好的图文阅读页」。</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">由 Deck Studio 自动化构建 · 纯静态输出，零前端框架依赖</div>
+</footer>
+</body>
+</html>

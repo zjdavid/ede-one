@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}} · {{AUTHOR}}</title>
+<meta name="description" content="{{SUMMARY_ESC}}">
+<link rel="canonical" href="{{CANONICAL_URL}}">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="{{SITE_NAME_ESC}}">
+<meta property="og:locale" content="{{LOCALE}}">
+<meta property="og:title" content="{{TITLE_ESC}}">
+<meta property="og:description" content="{{SUMMARY_ESC}}">
+<meta property="og:url" content="{{CANONICAL_URL}}">
+<meta property="og:image" content="{{OG_IMAGE_URL}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="{{DATE_ISO}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{TITLE_ESC}}">
+<meta name="twitter:description" content="{{SUMMARY_ESC}}">
+<meta name="twitter:image" content="{{OG_IMAGE_URL}}">
+<meta name="theme-color" content="{{THEME_COLOR}}">
+<link rel="preload" as="image" href="{{COVER_IMG}}" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{{JSON_LD}}</script>
+<style>
+:root{
+  --paper:#f9f6f0;
+  --card:#ffffff;
+  --ink:#141716;
+  --ink-2:#383d3b;
+  --muted:#676c68;
+  --faint:#949892;
+  --rule:#e5dfd2;
+  --accent:#1d6b66;
+  --accent-text:#165450;
+  --deep:#132a2e;
+  --deep-2:#0c1d20;
+  --deep-glow:#1d4248;
+  --on-deep:#f6f1e6;
+  --on-deep-2:rgba(246,241,230,.78);
+  --on-deep-3:rgba(246,241,230,.56);
+  --serif:"Noto Serif SC","Noto Serif CJK SC","Songti SC","STSong",serif;
+  --sans:"Noto Sans SC","Noto Sans CJK SC","PingFang SC","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  --wide:1180px;
+  --measure:680px;
+  --gut:clamp(16px,4vw,48px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ol,ul,figure{margin:0}
+img{max-width:100%}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:12px;z-index:30;padding:8px 12px;background:var(--on-deep);color:var(--deep)}
+.wrap{max-width:calc(var(--wide) + 2*var(--gut));margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+
+/* Hero Stage */
+.stage{background:radial-gradient(110% 90% at 92% -10%,var(--deep-glow) 0%,rgba(29,66,72,0) 60%),linear-gradient(180deg,var(--deep) 0%,var(--deep-2) 100%);color:var(--on-deep)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;font-size:14px}
+.brand{display:inline-flex;align-items:center;gap:10px;font:700 16px/1 var(--serif);letter-spacing:.06em;color:var(--on-deep)}
+.brand-mark{width:28px;height:28px;border-radius:7px;background:rgba(246,241,230,.12);border:1px solid rgba(246,241,230,.22);display:grid;place-items:center;font-size:14px}
+.bar nav{display:flex;gap:20px;color:var(--on-deep-2)}
+.bar nav a:hover{color:var(--on-deep)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(40px,6vw,80px) 0 clamp(40px,6vw,72px)}
+.kicker{font-size:13.5px;color:var(--on-deep-3)}
+.kicker>*+*::before{content:"·";margin:0 8px}
+.hero h1{margin-top:14px;font:900 clamp(30px,4.2vw,46px)/1.25 var(--serif);letter-spacing:.005em;text-wrap:balance}
+.lede{margin-top:18px;font-size:clamp(15.5px,1.45vw,17.5px);line-height:1.82;color:var(--on-deep-2)}
+.facts{margin-top:16px;font-size:14px;color:var(--on-deep-3)}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:26px;font-size:14.5px}
+.play{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:var(--on-deep);color:var(--deep);font-weight:700;transition:transform .2s}
+.play:hover{transform:translateY(-1px)}
+.actions .alt{color:var(--on-deep-2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.actions .alt:hover{color:var(--on-deep)}
+.cover{display:block;border-radius:10px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.08)}
+.cover img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+
+/* Sticky TOC */
+.toc{position:sticky;top:0;z-index:20;background:rgba(249,246,240,.94);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;align-items:center;gap:18px;height:58px}
+.toc-title{flex:0 1 auto;min-width:0;font:700 15px/1.3 var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:20em}
+.chapters{flex:1 1 auto;display:flex;gap:4px 18px;overflow-x:auto;scrollbar-width:none;font-size:14px;color:var(--muted);white-space:nowrap}
+.chapters::-webkit-scrollbar{display:none}
+.chapters a{padding:4px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.chapters a:hover{color:var(--ink)}
+.chapters a[aria-current=true]{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+.toc details{position:relative;flex:0 0 auto;margin-left:auto}
+.toc summary{list-style:none;cursor:pointer;font-size:14px;color:var(--ink-2);padding:6px 2px;user-select:none}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::after{content:" ▾";color:var(--faint)}
+.toc ol{position:absolute;right:0;top:40px;width:min(440px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;padding:10px;list-style:none;background:var(--card);border-radius:12px;box-shadow:0 18px 50px rgba(20,23,22,.16),0 0 0 1px var(--rule)}
+.toc ol a{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:8px;padding:7px 8px;border-radius:8px;font-size:14px;line-height:1.5;color:var(--ink-2)}
+.toc ol a:hover{background:#f2ede3;color:var(--ink)}
+.toc ol span{color:var(--faint);font-variant-numeric:tabular-nums}
+.toc .play-sm{flex:0 0 auto;padding:7px 14px;border-radius:999px;background:var(--ink);color:#fff;font-size:13.5px;font-weight:700}
+.toc .play-sm:hover{opacity:.88}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--accent)}
+
+/* Main Slide Entries */
+main{padding-bottom:64px}
+.slide{padding:clamp(48px,6vw,84px) 0 0}
+.slide+.slide{margin-top:clamp(8px,2vw,24px)}
+.slide-kicker{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.04em;color:var(--muted)}
+.slide-kicker::before{content:"";width:22px;height:1px;background:var(--faint)}
+.slide-kicker b{font-weight:600;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.slide h2{margin-top:12px;max-width:30em;font:800 clamp(22px,2.5vw,32px)/1.4 var(--serif);text-wrap:balance}
+.slide-body{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:22px}
+.with-script .slide-body{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start;gap:clamp(24px,4vw,48px)}
+.with-script figure{order:2;position:sticky;top:76px}
+.shot{display:block;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(20,23,22,.06),0 10px 30px rgba(20,23,22,.08),0 0 0 1px var(--rule);transition:transform .2s}
+.shot:hover{transform:translateY(-2px)}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.no-script figure{max-width:980px}
+
+.script p{font-size:17px;line-height:1.95;color:var(--ink-2)}
+.script p+p{margin-top:14px}
+.script .script-label{margin-bottom:10px;font-size:12.5px;line-height:1.6;letter-spacing:.08em;color:var(--faint)}
+details.text{margin-top:18px;border-top:1px solid var(--rule);padding-top:12px}
+details.text summary{cursor:pointer;font-size:13.5px;color:var(--muted);user-select:none}
+details.text summary:hover{color:var(--ink)}
+details.text .lines{margin-top:10px}
+details.text .lines p{font-size:15px;line-height:1.8;color:var(--ink-2)}
+details.text .lines p+p{margin-top:6px}
+.links{margin-top:16px;font-size:14.5px;line-height:1.7}
+.links span{display:block;font-size:12.5px;letter-spacing:.06em;color:var(--faint);margin-bottom:4px}
+.links a{color:var(--accent-text);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;margin-right:14px}
+
+/* Colophon & Footer */
+.colophon{margin-top:64px;padding:36px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.colophon h3{font:700 16px/1.4 var(--serif);margin-bottom:8px}
+.colophon p{font-size:14.5px;color:var(--muted);line-height:1.75}
+.colophon a.cta{display:inline-block;margin-top:10px;font-size:14.5px;font-weight:600;color:var(--accent-text);text-decoration:underline;text-underline-offset:4px}
+
+.related{margin-top:12px;padding:32px 0;border-top:1px solid var(--rule)}
+.related h3{font:700 15px/1.4 var(--serif);color:var(--muted);margin-bottom:16px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.related-card{display:block;padding:16px 18px;border-radius:10px;background:var(--card);border:1px solid var(--rule);transition:border-color .2s}
+.related-card:hover{border-color:var(--accent)}
+.related-card b{display:block;font:700 15.5px/1.4 var(--serif);color:var(--ink)}
+.related-card span{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+
+footer{padding:28px 0 44px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer nav{display:flex;gap:18px}
+footer a:hover{color:var(--ink)}
+
+@media (max-width:960px){
+  .hero{grid-template-columns:1fr}
+  .with-script .slide-body{grid-template-columns:1fr}
+  .with-script figure{order:0;position:static}
+  .toc-title{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="stage">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="/decks/">
+        <span class="brand-mark">D</span>
+        <span>{{SITE_NAME}}</span>
+      </a>
+      <nav aria-label="主导航">
+        {{NAV_LINKS}}
+      </nav>
+    </div>
+
+    <div class="hero">
+      <div>
+        <div class="kicker">{{HERO_KICKER}}</div>
+        <h1>{{TITLE}}</h1>
+        <p class="lede">{{SUMMARY}}</p>
+        <p class="facts">{{HERO_FACTS}}</p>
+        <div class="actions">
+          <a class="play" href="./slides/">▶ 播放幻灯片</a>
+          <a class="alt" href="#slide-1">直接往下读 ↓</a>
+        </div>
+      </div>
+      <a class="cover" href="./slides/" aria-label="全屏播放幻灯片">
+        <img src="{{COVER_IMG}}" alt="{{TITLE_ESC}} 封面" width="1600" height="900">
+      </a>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="课件目录">
+  <div class="wrap">
+    <span class="toc-title">{{TITLE}}</span>
+    <div class="chapters">
+      {{CHAPTER_LINKS}}
+    </div>
+    <details>
+      <summary>目录</summary>
+      <ol>
+        {{TOC_ITEMS}}
+      </ol>
+    </details>
+    <a class="play-sm" href="./slides/">▶ 播放</a>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</nav>
+
+<main id="main" class="wrap">
+  {{SLIDES_HTML}}
+
+  <section class="colophon">
+    <div>
+      <h3>关于这份课件</h3>
+      <p>这是幻灯片的静态图文阅读版：右侧每张图为原幻灯片最终态截图，左侧讲稿与文字均由同一份源码自动提取生成。</p>
+      <a class="cta" href="./slides/">全屏播放原幻灯片（支持提词器与分步动画）→</a>
+    </div>
+    <div>
+      <h3>快捷键提示</h3>
+      <p>进入放映页后，可用 <code>→</code> / <code>空格</code> 逐步推进，<code>N</code> 打开右侧提词器，<code>O</code> 查看全页总览，<code>F</code> 切换全屏，<code>G</code> 查看录屏摄像头安全区。</p>
+    </div>
+  </section>
+
+  {{RELATED_HTML}}
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>{{FOOTER_NOTE}}</span>
+    <nav>
+      <a href="/decks/">全部课件</a>
+      <a href="./slides/">全屏放映</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(() => {
+  // Hash compatibility (#s3, #slide-03, #/2 -> #slide-3)
+  const h = location.hash;
+  const m = h.match(/^#s(\d+)$/) || h.match(/^#slide-0+(\d+)$/) || h.match(/^#\/(\d+)/);
+  if (m) {
+    const n = +m[1] + (h.startsWith("#/") ? 1 : 0);
+    const t = document.getElementById("slide-" + n);
+    if (t) {
+      history.replaceState(null, "", "#slide-" + n);
+      t.scrollIntoView();
+    }
+  }
+
+  // Reading progress bar
+  const bar = document.querySelector(".progress");
+  const main = document.querySelector("main");
+  const tick = () => {
+    if (!bar || !main) return;
+    const b = main.getBoundingClientRect();
+    const denom = Math.max(1, b.height - innerHeight);
+    const p = Math.min(1, Math.max(0, -b.top / denom));
+    bar.style.width = p * 100 + "%";
+  };
+  addEventListener("scroll", tick, { passive: true });
+  tick();
+
+  // Active chapter highlight via IntersectionObserver
+  const links = [...document.querySelectorAll(".chapters a")];
+  if (links.length && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        const c = e.target.dataset.chapter;
+        if (!c) continue;
+        links.forEach((a) => a.setAttribute("aria-current", String(a.dataset.chapter === c)));
+      }
+    }, { rootMargin: "-35% 0px -55% 0px" });
+    document.querySelectorAll(".slide").forEach((s) => io.observe(s));
+  }
+
+  // Close TOC dropdown after selection or outside click
+  const d = document.querySelector(".toc details");
+  if (d) {
+    d.addEventListener("click", (e) => {
+      if (e.target.closest("ol a")) d.open = false;
+    });
+    document.addEventListener("click", (e) => {
+      if (d.open && !d.contains(e.target)) d.open = false;
+    });
+  }
+})();
+</script>
+</body>
+</html>

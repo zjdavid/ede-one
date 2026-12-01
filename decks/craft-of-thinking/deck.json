@@ -1,0 +1,16 @@
+{
+  "slug": "craft-of-thinking",
+  "title": "工具越来越快，为什么好作品还是稀缺？",
+  "summary": "生成内容几乎零成本的时代，拉开差距的不再是产出速度，而是两件无法外包的事：对问题边界的判断力，以及在真实反馈里打磨出来的手艺。",
+  "date": "2026-11-30",
+  "dateDisplay": "2026年11月30日",
+  "category": "公开分享",
+  "venue": "Deck Studio 示例场",
+  "audience": "创作者、工程师与产品设计者",
+  "tags": ["方法论", "判断力", "手艺"],
+  "chapters": [
+    { "id": "illusion", "label": "一、效率的幻觉" },
+    { "id": "structure", "label": "二、好作品的底层结构" },
+    { "id": "practice", "label": "三、把判断练成手艺" }
+  ]
+}

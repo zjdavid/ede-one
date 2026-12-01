@@ -1,0 +1,13 @@
+{
+  "siteName": "Deck Studio",
+  "author": "林默",
+  "tagline": "一份源码，同时输出全屏交互式幻灯片与图文阅读页",
+  "baseUrl": "https://ede.one",
+  "locale": "zh_CN",
+  "themeColor": "#132a2e",
+  "nav": [
+    { "label": "全部课件", "href": "/decks/" },
+    { "label": "关于系统", "href": "/decks/#about" }
+  ],
+  "footerNote": "由 Deck Studio 自动化构建 · 纯静态输出，零前端框架依赖"
+}

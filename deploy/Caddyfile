@@ -1,0 +1,8 @@
+ede.one, www.ede.one {
+    root * /var/www/ede.one
+    encode zstd gzip
+    file_server
+
+    @assets path /deck-slides/*
+    header @assets Cache-Control "public, max-age=31536000, immutable"
+}

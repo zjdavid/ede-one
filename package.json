@@ -1,0 +1,11 @@
+{
+  "name": "deck-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-source dual-mode presentation system: interactive HTML slides + automated editorial reader pages.",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "dev": "python3 -m http.server 4173 --directory dist",
+    "new": "python3 scripts/new_deck.py"
+  }
+}
